@@ -1,0 +1,6 @@
+{
+  "Name": "BankA1_project",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
